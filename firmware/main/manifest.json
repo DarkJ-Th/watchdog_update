@@ -5,10 +5,10 @@
   "firmware": {
     "name": "VanShop.ino.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/ino/VanShop.ino.bin",
-    "size": 1657744,
-    "sha256": "a9113ec81434ee4cdb9c2a786522155304ffc7eedab32bfa032cf73ed680b8a5",
+    "size": 1657792,
+    "sha256": "438c19251b275dc159930febd38eefcea9b691751e719329d8cbfe1249bdc356",
     "path": "firmware/main/ino/VanShop.ino.bin",
-    "ts": 1796632199217
+    "ts": 1796633480815
   },
   "partitions": {
     "name": "VanShop.ino.partitions.bin",
