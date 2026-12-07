@@ -20,20 +20,26 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Thai"
 .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.3)}
 .dot.off{background:#f87171;box-shadow:0 0 0 4px rgba(248,113,113,.3)}
 main{max-width:980px;margin:-60px auto 40px;padding:0 16px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px;align-items:start}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-.head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
-.tag{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;color:#fff;background:var(--mute)}
+.head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:8px}
+.tag{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;color:#fff;background:var(--mute);flex:none}
 .tag.old{background:var(--old)}.tag.new{background:var(--new)}
-.card h2{margin:0;font-size:18px}
+.card h2{margin:0;font-size:17px}
+.progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px;align-items:start}
+@media(max-width:860px){.progs{grid-template-columns:1fr}}
+.vlabel{font-size:12px;color:var(--mute);display:block;margin-bottom:4px}
+.slot{padding:12px 0;border-top:1px solid var(--line)}
+.slot.first{margin-top:14px}
+.slabel{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}
+.slabel b{font-size:13px}
+.slabel small{color:var(--mute);font-size:11px;font-family:ui-monospace,Menlo,Consolas,monospace}
 .drop{display:flex;align-items:center;justify-content:center;gap:10px;border:2px dashed var(--line);border-radius:12px;padding:10px 14px;text-align:center;cursor:pointer;transition:.2s;color:var(--mute);font-size:13px}
 .drop:hover,.drop.over{border-color:var(--a);background:color-mix(in srgb,var(--a) 8%,transparent);color:var(--a)}
 .drop svg{width:20px;height:20px;flex:none}
 .drop b{color:var(--ink);font-size:13px;font-weight:600}
 input[type=file]{display:none}
 .ver,.in{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
-.ver{margin-top:12px}
+.ver{font-size:16px;font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace}
 .file{display:none;margin-top:10px}
 .file.show{display:block}
 .fname{display:flex;align-items:center;gap:10px;font-weight:600;min-width:0}
@@ -44,7 +50,7 @@ input[type=file]{display:none}
 details.more{margin-top:10px}
 details.more summary{font-size:12px;font-weight:600;color:var(--mute)}
 details.more .meta{margin:8px 0 0}
-.ico{flex:none;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700}
+.ico{flex:none;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;display:grid;place-items:center;font-size:10px;font-weight:700}
 .meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:12px;margin:12px 0}
 .meta span:nth-child(odd){color:var(--mute)}
 .meta code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;word-break:break-all}
@@ -55,32 +61,17 @@ button:hover{filter:brightness(1.1)}
 button.ghost{background:transparent;color:var(--mute);border:1px solid var(--line)}
 button.ghost:hover{color:#ef4444;border-color:#ef4444}
 .row{display:flex;gap:8px;margin-top:12px}
-.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:12px;display:none}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:10px;display:none}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width .2s}
-.sec{margin-top:18px}
-.sec h3{margin:0 0 10px;font-size:15px}
-pre{margin:0;background:#0d1224;color:#cfe3ff;padding:16px;border-radius:14px;overflow-x:auto;font-size:12.5px;line-height:1.6;font-family:ui-monospace,Menlo,Consolas,monospace}
+.man{margin-top:6px;padding-top:16px;border-top:2px solid var(--line)}
+.man h3{margin:0 0 10px;font-size:14px}
+pre{margin:0;background:#0d1224;color:#cfe3ff;padding:12px;border-radius:14px;overflow:auto;font-size:11.5px;line-height:1.55;font-family:ui-monospace,Menlo,Consolas,monospace;max-height:260px}
 .note{font-size:13px;color:var(--mute);line-height:1.6;margin-top:10px}
 .cfg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
 @media(max-width:720px){.cfg{grid-template-columns:1fr}}
 .cfg label{font-size:12px;color:var(--mute);display:block;margin-bottom:4px}
 .cfg .full{grid-column:1/-1}
 summary{cursor:pointer;font-weight:700;font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.pill{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
-.pill:hover{border-color:var(--a);filter:none}
-.pill.on{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border-color:transparent}
-.pill small{font-weight:600;opacity:.75;font-size:11px}
-.addchip{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
-.addchip .in{flex:1;min-width:180px}
-.empty{text-align:center;color:var(--mute);padding:26px 10px;font-size:14px}
-.cur{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.cur h3{margin:0}
-.relcard{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
-@media(max-width:720px){.relcard{grid-template-columns:1fr}}
-.relcard h3{margin:0;font-size:15px}
-.relcard .ver{margin-top:0;font-size:18px;font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace}
-.chipin{font-weight:700;margin-top:0;margin-bottom:12px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:#111827;color:#fff;padding:10px 18px;border-radius:99px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;max-width:90vw}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -88,7 +79,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px}
 <body>
 <div class="hero"><div class="wrap">
   <h1>🐶 Watchdog Update</h1>
-  <p>อัปโหลดไฟล์เฟิร์มแวร์ Watchdog ไฟล์เดียว ตั้งเลขเวอร์ชัน แล้วให้อุปกรณ์ดึงลิงก์ manifest เพื่ออัปเดต</p>
+  <p>3 โปรแกรม (โปรเจคหลัก / Installer / Update) แยกกันโดยสิ้นเชิง — โปรแกรมละ 4 ไฟล์ เวอร์ชัน manifest และลิงก์ของตัวเอง</p>
   <span class="chip"><span class="dot off" id="dot"></span><span id="status">กำลังเชื่อมต่อ...</span></span>
 </div></div>
 
@@ -105,36 +96,28 @@ summary{cursor:pointer;font-weight:700;font-size:15px}
     <p class="note">สร้าง Token ที่ GitHub → Settings → Developer settings → Fine-grained tokens เลือกเฉพาะ repo นี้ และให้สิทธิ์ <b>Contents: Read and write</b> Token จะเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น ไม่ถูกส่งไปที่อื่นนอกจาก api.github.com</p>
   </details>
 
-  <div class="card relcard">
-    <h3>🏷️ เวอร์ชัน</h3>
-    <input class="ver" id="v-all" placeholder="เช่น 1.0.0" autocomplete="off">
-  </div>
-
-  <div class="card sec" id="c-fw">
-    <div class="head"><h2>📦 ไฟล์ Watchdog Firmware</h2><span class="tag" id="t-fw">ว่าง</span></div>
-    <label class="drop" id="d-fw">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
-      <b>วางไฟล์ .bin ที่นี่</b><span>หรือคลิกเลือก</span>
-      <input type="file" accept=".bin" id="f-fw">
-    </label>
-    <div class="bar" id="b-fw"><i></i></div>
-    <div class="file" id="i-fw"></div>
-    <p class="note">อัปโหลดไฟล์ใหม่จะแทนที่ไฟล์เดิมโดยอัตโนมัติ</p>
-  </div>
-
-  <div class="card sec">
-    <h3>🧾 Manifest สำหรับ MCU</h3>
-    <pre id="manifest">// อัปโหลดไฟล์ก่อน</pre>
-    <div class="row"><button id="copyMan">คัดลอก JSON</button></div>
-    <h3 style="margin-top:18px">ลิงก์ manifest (ให้อุปกรณ์ดึงลิงก์นี้ลิงก์เดียว)</h3>
-    <div class="url"><code id="manUrl">-</code><button data-copy-id="manUrl">คัดลอก</button></div>
-    <p class="note">อุปกรณ์อ่าน <code>version</code> เทียบกับเวอร์ชันที่ติดตั้งอยู่ ถ้าใหม่กว่าให้ดาวน์โหลดจาก <code>firmware.url</code> แล้วตรวจ <code>firmware.sha256</code> ก่อนเขียนลง flash</p>
-  </div>
+  <div class="progs" id="progs"></div>
+  <p class="note">อุปกรณ์แต่ละตัวให้ดึงเฉพาะลิงก์ manifest ของโปรแกรมตัวเอง อ่าน <code>version</code> เทียบกับที่ติดตั้งอยู่ ถ้าใหม่กว่าให้ดาวน์โหลด <code>firmware</code>, <code>partitions</code>, <code>boot_app0</code>, <code>bootloader</code> จาก <code>url</code> แล้วตรวจ <code>sha256</code> ก่อนเขียนลง flash</p>
 </main>
 <div class="toast" id="toast"></div>
 
 <script>
-const state={fw:null,version:""};
+/* ---- โปรแกรม 3 ตัว × ไฟล์ 4 ช่อง (แต่ละโปรแกรมมีเวอร์ชัน + manifest + ลิงก์ของตัวเอง) ---- */
+const PROGS=[
+  {id:"main",     icon:"🧩", title:"โปรแกรมหลัก (Main Project)"},
+  {id:"installer",icon:"💿", title:"โปรแกรม Installer"},
+  {id:"update",   icon:"🔄", title:"โปรแกรม Update"}
+];
+const SLOTS=[
+  {id:"ino", mk:"firmware",  label:".ino.bin",   hint:"xxx.ino.bin",    short:"APP"},
+  {id:"part",mk:"partitions",label:"partitions", hint:"partitions.bin", short:"PART"},
+  {id:"app0",mk:"boot_app0", label:"boot_app0",  hint:"boot_app0.bin",  short:"APP0"},
+  {id:"boot",mk:"bootloader",label:"bootloader", hint:"bootloader.bin", short:"BOOT"}
+];
+const state={};
+PROGS.forEach(p=>{state[p.id]={version:"",files:{}};SLOTS.forEach(s=>state[p.id].files[s.id]=null)});
+const MAN=pid=>`firmware/${pid}/manifest.json`;
+
 const $=s=>document.querySelector(s);
 const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600)};
 const fmt=n=>n<1024?n+" B":n<1048576?(n/1024).toFixed(1)+" KB":(n/1048576).toFixed(2)+" MB";
@@ -143,8 +126,36 @@ const LS={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,
 const cfg=()=>({owner:$("#s-owner").value.trim(),repo:$("#s-repo").value.trim(),branch:$("#s-branch").value.trim()||"main",token:$("#s-token").value.trim()});
 const enc=p=>p.split("/").map(encodeURIComponent).join("/");
 const rawUrl=p=>{const c=cfg();return `https://raw.githubusercontent.com/${c.owner}/${c.repo}/${c.branch}/${enc(p)}`};
-const MAN="firmware/manifest.json";
 const needToken=()=>{if(cfg().token)return true;toast("ใส่ GitHub Token ในส่วนตั้งค่าก่อน");$("#settings").open=true;return false};
+
+/* คิวทำงานทีละงาน กัน commit ชนกันเมื่อลากหลายไฟล์พร้อมกัน */
+let lock=Promise.resolve();
+const withLock=fn=>{const p=lock.then(fn);lock=p.catch(()=>{});return p};
+
+/* ---- สร้างการ์ด ---- */
+const UPSVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>';
+$("#progs").innerHTML=PROGS.map(p=>`
+  <div class="card" id="c-${p.id}">
+    <div class="head"><h2>${p.icon} ${p.title}</h2><span class="tag" id="t-${p.id}">0/4</span></div>
+    <label class="vlabel" for="v-${p.id}">🏷️ เวอร์ชัน</label>
+    <input class="ver" id="v-${p.id}" data-vp="${p.id}" placeholder="เช่น 1.0.0" autocomplete="off">
+    ${SLOTS.map((s,i)=>`
+    <div class="slot${i===0?" first":""}" id="s-${p.id}-${s.id}">
+      <div class="slabel"><b>${s.label}</b><small>${s.hint}</small></div>
+      <label class="drop" data-p="${p.id}" data-s="${s.id}">
+        ${UPSVG}<b>วางไฟล์ .bin ที่นี่</b><span>หรือคลิกเลือก</span>
+        <input type="file" accept=".bin">
+      </label>
+      <div class="bar"><i></i></div>
+      <div class="file"></div>
+    </div>`).join("")}
+    <div class="man">
+      <h3>🧾 Manifest — ${p.title}</h3>
+      <pre id="mj-${p.id}">// อัปโหลดไฟล์ก่อน</pre>
+      <div class="row"><button data-copy-id="mj-${p.id}">คัดลอก JSON</button></div>
+      <div class="url"><code id="mu-${p.id}">-</code><button data-copy-id="mu-${p.id}">คัดลอกลิงก์</button></div>
+    </div>
+  </div>`).join("");
 
 /* ---- settings (คีย์ wd.* แยกจากเว็บเดิม ป้องกันค่าชนกันเมื่อโฮสต์โดเมนเดียวกัน) ---- */
 (()=>{
@@ -171,107 +182,128 @@ async function gh(method,path,body){
 const b64=buf=>{let s="";const u=new Uint8Array(buf);for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
 async function sha256(buf){const h=await crypto.subtle.digest("SHA-256",buf);return [...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,"0")).join("")}
 
-/* ---- manifest ---- */
-function manifestObj(){
-  const f=state.fw,out={product:"Watchdog",version:state.version||null};
-  if(f)out.firmware={name:f.name,url:rawUrl(f.path),size:f.size,sha256:f.sha,path:f.path,ts:f.ts};
+/* ---- manifest (แยกไฟล์ต่อโปรแกรม: firmware/<โปรแกรม>/manifest.json) ---- */
+const fileObj=f=>({name:f.name,url:rawUrl(f.path),size:f.size,sha256:f.sha,path:f.path,ts:f.ts});
+function manifestObj(pid){
+  const st=state[pid],out={product:"Watchdog",program:pid,version:st.version||null};
+  SLOTS.forEach(s=>{const f=st.files[s.id];if(f)out[s.mk]=fileObj(f)});
   return out;
 }
-async function saveManifest(){
-  const cur=await gh("GET",MAN);
-  const text=JSON.stringify(manifestObj(),null,2);
-  await gh("PUT",MAN,{message:"update manifest",content:b64(new TextEncoder().encode(text)),sha:cur?cur.sha:undefined});
+const hasAny=pid=>SLOTS.some(s=>state[pid].files[s.id]);
+async function saveManifest(pid){
+  const cur=await gh("GET",MAN(pid));
+  const text=JSON.stringify(manifestObj(pid),null,2);
+  await gh("PUT",MAN(pid),{message:`update manifest: ${pid}`,content:b64(new TextEncoder().encode(text)),sha:cur?cur.sha:undefined});
 }
 
 /* ---- UI ---- */
-function renderAll(){
-  const d=state.fw,box=$("#i-fw"),t=$("#t-fw");
-  t.className="tag"+(d?" new":"");
-  t.textContent=d?(state.version?"v"+state.version:"พร้อมใช้งาน"):"ว่าง";
-  if(!d){box.classList.remove("show");box.innerHTML=""}
-  else{
+function renderProg(p){
+  const st=state[p.id];let n=0;
+  SLOTS.forEach(s=>{
+    const d=st.files[s.id],box=$(`#s-${p.id}-${s.id} .file`);
+    if(!d){box.classList.remove("show");box.innerHTML="";return}
+    n++;
     box.classList.add("show");
     const url=rawUrl(d.path);
     box.innerHTML=`
-    <div class="fname"><div class="ico">BIN</div><div class="nm"><span title="${esc(d.name)}">${esc(d.name)}</span><small>${fmt(d.size)} · ${new Date(d.ts).toLocaleString("th-TH",{dateStyle:"short",timeStyle:"short"})}</small></div><button class="ghost x" data-del="fw">ลบ</button></div>
+    <div class="fname"><div class="ico">${s.short}</div><div class="nm"><span title="${esc(d.name)}">${esc(d.name)}</span><small>${fmt(d.size)} · ${new Date(d.ts).toLocaleString("th-TH",{dateStyle:"short",timeStyle:"short"})}</small></div><button class="ghost x" data-del="${p.id}:${s.id}">ลบ</button></div>
     <div class="url"><code>${esc(url)}</code><button data-copy="${esc(url)}">คัดลอก</button></div>
     <details class="more"><summary>รายละเอียด</summary><div class="meta"><span>SHA-256</span><code>${esc(d.sha)}</code></div></details>`;
-  }
-  $("#v-all").value=state.version||"";
-  $("#manifest").textContent=(state.fw||state.version)?JSON.stringify(manifestObj(),null,2):"// อัปโหลดไฟล์ก่อน";
-  const c=cfg();$("#manUrl").textContent=c.owner&&c.repo?rawUrl(MAN):"-";
+  });
+  const t=$("#t-"+p.id);
+  t.className="tag"+(n===SLOTS.length?" new":n>0?" old":"");
+  t.textContent=n===SLOTS.length?(st.version?"ครบ 4/4 · v"+st.version:"ครบ 4/4"):n+"/4";
+  $("#v-"+p.id).value=st.version||"";
+  $("#mj-"+p.id).textContent=(hasAny(p.id)||st.version)?JSON.stringify(manifestObj(p.id),null,2):"// อัปโหลดไฟล์ก่อน";
+  const c=cfg();$("#mu-"+p.id).textContent=c.owner&&c.repo?rawUrl(MAN(p.id)):"-";
 }
+const renderAll=()=>PROGS.forEach(renderProg);
 function setStatus(t,ok){$("#status").textContent=t;$("#dot").classList.toggle("off",!ok)}
 
 async function load(){
   const c=cfg();
-  if(!c.owner||!c.repo){setStatus("ยังไม่ได้ตั้งค่า repo",false);return}
+  if(!c.owner||!c.repo){setStatus("ยังไม่ได้ตั้งค่า repo",false);renderAll();return}
   try{
-    const j=await gh("GET",MAN);
-    let m={};
-    if(j)m=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),x=>x.charCodeAt(0))));
-    state.fw=null;state.version=m.version||"";
-    if(m.firmware&&m.firmware.path)state.fw={name:m.firmware.name||m.firmware.path.split("/").pop(),size:m.firmware.size,sha:m.firmware.sha256,path:m.firmware.path,ts:m.firmware.ts||Date.now()};
+    const toF=o=>o&&o.path?{name:o.name||o.path.split("/").pop(),size:o.size,sha:o.sha256,path:o.path,ts:o.ts||Date.now()}:null;
+    await Promise.all(PROGS.map(async p=>{
+      const j=await gh("GET",MAN(p.id));
+      let m={};
+      if(j)m=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),x=>x.charCodeAt(0))));
+      state[p.id].version=m.version||"";
+      SLOTS.forEach(s=>{state[p.id].files[s.id]=toF(m[s.mk])});
+    }));
     setStatus(c.token?"พร้อมใช้งาน":"อ่านอย่างเดียว (ยังไม่ใส่ Token)",!!c.token);
   }catch(e){setStatus("เชื่อมต่อ GitHub ไม่ได้: "+e.message,false)}
   renderAll();
 }
 
-async function handle(file){
+async function handle(pid,sid,file){
   if(!file)return;
   if(!/\.bin$/i.test(file.name)){toast("รองรับเฉพาะไฟล์ .bin");return}
   if(!needToken())return;
-  // ถ้ายังไม่ได้กรอกเวอร์ชัน ลองอ่านจากชื่อไฟล์ เช่น watchdog_v1.0.2.bin
-  const vin=$("#v-all");
-  if(!vin.value.trim()){const m=file.name.match(/(\d+(?:\.\d+)+)/);if(m)vin.value=m[1]}
-  state.version=vin.value.trim();
-  const bar=$("#b-fw"),fill=bar.firstElementChild;bar.style.display="block";fill.style.width="20%";
-  try{
-    const buf=await file.arrayBuffer(),sha=await sha256(buf);fill.style.width="40%";
-    const path=`firmware/watchdog/${file.name}`,prev=state.fw;
-    const ex=await gh("GET",path);
-    await gh("PUT",path,{message:`upload watchdog: ${file.name}`,content:b64(buf),sha:ex?ex.sha:undefined});
-    fill.style.width="70%";
-    if(prev&&prev.path!==path){try{const p=await gh("GET",prev.path);if(p)await gh("DELETE",prev.path,{message:"remove replaced file",sha:p.sha})}catch{}}
-    state.fw={name:file.name,size:file.size,sha,path,ts:Date.now()};
-    await saveManifest();fill.style.width="100%";
-    renderAll();
-    toast("อัปโหลดสำเร็จ ✓"+(state.version?" v"+state.version:""));
-  }catch(e){toast("อัปโหลดล้มเหลว: "+e.message)}
+  // ถ้าโปรแกรมนี้ยังไม่ได้กรอกเวอร์ชัน ลองอ่านจากชื่อไฟล์ .ino.bin เช่น watchdog_v1.0.2.ino.bin
+  const vin=$("#v-"+pid);
+  if(sid==="ino"&&!vin.value.trim()){const m=file.name.match(/(\d+(?:\.\d+)+)/);if(m)vin.value=m[1]}
+  state[pid].version=vin.value.trim();
+  const bar=$(`#s-${pid}-${sid} .bar`),fill=bar.firstElementChild;bar.style.display="block";fill.style.width="10%";
+  await withLock(async()=>{
+    try{
+      fill.style.width="20%";
+      const buf=await file.arrayBuffer(),sha=await sha256(buf);fill.style.width="40%";
+      const path=`firmware/${pid}/${sid}/${file.name}`,prev=state[pid].files[sid];
+      const ex=await gh("GET",path);
+      await gh("PUT",path,{message:`upload ${pid}/${sid}: ${file.name}`,content:b64(buf),sha:ex?ex.sha:undefined});
+      fill.style.width="70%";
+      if(prev&&prev.path!==path){try{const p=await gh("GET",prev.path);if(p)await gh("DELETE",prev.path,{message:"remove replaced file",sha:p.sha})}catch{}}
+      state[pid].files[sid]={name:file.name,size:file.size,sha,path,ts:Date.now()};
+      await saveManifest(pid);fill.style.width="100%";
+      renderAll();
+      toast(`อัปโหลดสำเร็จ ✓ ${file.name}`);
+    }catch(e){toast("อัปโหลดล้มเหลว: "+e.message)}
+  });
   setTimeout(()=>{bar.style.display="none";fill.style.width="0"},600);
 }
-(()=>{
-  const dz=$("#d-fw"),inp=$("#f-fw");
-  inp.onchange=()=>{handle(inp.files[0]);inp.value=""};
+
+/* ---- ผูก event ให้ทุกช่อง ---- */
+document.querySelectorAll(".drop").forEach(dz=>{
+  const pid=dz.dataset.p,sid=dz.dataset.s,inp=dz.querySelector("input");
+  inp.onchange=()=>{const f=inp.files[0];inp.value="";handle(pid,sid,f)};
   ["dragenter","dragover"].forEach(e=>dz.addEventListener(e,ev=>{ev.preventDefault();dz.classList.add("over")}));
   ["dragleave","drop"].forEach(e=>dz.addEventListener(e,ev=>{ev.preventDefault();dz.classList.remove("over")}));
-  dz.addEventListener("drop",ev=>handle(ev.dataTransfer.files[0]));
-})();
+  dz.addEventListener("drop",ev=>handle(pid,sid,ev.dataTransfer.files[0]));
+});
 
-// แก้เวอร์ชันหลังอัปโหลดแล้ว → อัปเดต manifest
-$("#v-all").onchange=async e=>{
-  state.version=e.target.value.trim();
-  if(!state.fw){renderAll();return}
-  if(!needToken())return;
-  try{await saveManifest();renderAll();toast("บันทึกเวอร์ชันแล้ว")}catch(x){toast("บันทึกไม่ได้: "+x.message)}
-};
+// แก้เวอร์ชันของโปรแกรมใดโปรแกรมหนึ่ง → อัปเดตเฉพาะ manifest ของโปรแกรมนั้น
+document.querySelectorAll(".ver").forEach(inp=>{
+  inp.onchange=async e=>{
+    const pid=inp.dataset.vp;
+    state[pid].version=e.target.value.trim();
+    if(!hasAny(pid)){renderProg(PROGS.find(p=>p.id===pid));return}
+    if(!needToken())return;
+    await withLock(async()=>{
+      try{await saveManifest(pid);renderAll();toast("บันทึกเวอร์ชันแล้ว")}catch(x){toast("บันทึกไม่ได้: "+x.message)}
+    });
+  };
+});
 
 document.addEventListener("click",async e=>{
   const c=e.target.closest("[data-copy]"),ci=e.target.closest("[data-copy-id]");
   if(c||ci){try{await navigator.clipboard.writeText(c?c.dataset.copy:$("#"+ci.dataset.copyId).textContent);toast("คัดลอกแล้ว")}catch{toast("คัดลอกไม่ได้")}}
   const d=e.target.closest("[data-del]");
   if(d&&confirm("ลบไฟล์นี้ถาวร?")){
-    const r=state.fw;
+    const [pid,sid]=d.dataset.del.split(":"),r=state[pid]&&state[pid].files[sid];
     if(!r||!needToken())return;
-    try{
-      const p=await gh("GET",r.path);
-      if(p)await gh("DELETE",r.path,{message:"delete watchdog firmware",sha:p.sha});
-      state.fw=null;await saveManifest();renderAll();toast("ลบแล้ว");
-    }catch(x){toast("ลบไม่ได้: "+x.message)}
+    await withLock(async()=>{
+      try{
+        const p=await gh("GET",r.path);
+        if(p)await gh("DELETE",r.path,{message:`delete ${pid}/${sid}`,sha:p.sha});
+        state[pid].files[sid]=null;await saveManifest(pid);renderAll();toast("ลบแล้ว");
+      }catch(x){toast("ลบไม่ได้: "+x.message)}
+    });
   }
 });
-$("#copyMan").onclick=async()=>{try{await navigator.clipboard.writeText($("#manifest").textContent);toast("คัดลอกแล้ว")}catch{toast("คัดลอกไม่ได้")}};
 
+renderAll();
 load();
 </script>
 </body>
