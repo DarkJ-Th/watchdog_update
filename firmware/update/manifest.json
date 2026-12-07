@@ -2,14 +2,6 @@
   "product": "Watchdog",
   "program": "update",
   "version": null,
-  "firmware": {
-    "name": "PromptPay_Updater.ino.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/ino/PromptPay_Updater.ino.bin",
-    "size": 1213136,
-    "sha256": "1afefa412c6df41ed44d8c276d8a3790738bb043be4906810998ce93f478d24d",
-    "path": "firmware/update/ino/PromptPay_Updater.ino.bin",
-    "ts": 1796633243698
-  },
   "partitions": {
     "name": "PromptPay_Updater.ino.partitions.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/part/PromptPay_Updater.ino.partitions.bin",
