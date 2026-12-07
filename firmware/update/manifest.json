@@ -24,7 +24,7 @@
     "size": 8192,
     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
     "path": "firmware/update/app0/boot_app0.bin",
-    "ts": 1796631223028
+    "ts": 1796633263841
   },
   "bootloader": {
     "name": "PromptPay_Updater.ino.bootloader.bin",
