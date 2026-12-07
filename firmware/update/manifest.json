@@ -17,5 +17,13 @@
     "sha256": "e4b07fcb52ee813e45ffa043d577bdee8a711237ab7cff3db9cdf8bb58bb383e",
     "path": "firmware/update/part/12.ino.partitions.bin",
     "ts": 1796654886270
+  },
+  "boot_app0": {
+    "name": "boot_app0.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/app0/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "path": "firmware/update/app0/boot_app0.bin",
+    "ts": 1796654899489
   }
 }
