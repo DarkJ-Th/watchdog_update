@@ -9,5 +9,13 @@
     "sha256": "7c0c9b12a10deb365c1e80760e9f24559670dfa74759e0e1a66945e36def1111",
     "path": "firmware/main/ino/VanShop2.ino.bin",
     "ts": 1797378355928
+  },
+  "partitions": {
+    "name": "VanShop2.ino.partitions.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/part/VanShop2.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "116d6f3af06244ad38f3961bd44752ac97c05849c66b53c82d7619a50f210fc2",
+    "path": "firmware/main/part/VanShop2.ino.partitions.bin",
+    "ts": 1797378460585
   }
 }
