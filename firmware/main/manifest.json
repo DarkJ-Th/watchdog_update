@@ -2,14 +2,6 @@
   "product": "Watchdog",
   "program": "main",
   "version": null,
-  "firmware": {
-    "name": "PromptPay_Pos_CYD.ino.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/ino/PromptPay_Pos_CYD.ino.bin",
-    "size": 1424640,
-    "sha256": "4b6cf982e6c6cbebc0df641b2e9c25a1e903752b40ecc8802db479d99440843f",
-    "path": "firmware/main/ino/PromptPay_Pos_CYD.ino.bin",
-    "ts": 1797376423497
-  },
   "partitions": {
     "name": "PromptPay_Pos_CYD.ino.partitions.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/part/PromptPay_Pos_CYD.ino.partitions.bin",
