@@ -2,14 +2,6 @@
   "product": "Watchdog",
   "program": "update",
   "version": null,
-  "firmware": {
-    "name": "12.ino.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/ino/12.ino.bin",
-    "size": 1240736,
-    "sha256": "31a8c12062a318e7bb6d50215dd3630e7121d0ee5a27c3451cbce228a4dcc6db",
-    "path": "firmware/update/ino/12.ino.bin",
-    "ts": 1796654876630
-  },
   "partitions": {
     "name": "12.ino.partitions.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/part/12.ino.partitions.bin",
