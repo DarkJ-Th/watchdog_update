@@ -2,14 +2,6 @@
   "product": "Watchdog",
   "program": "main",
   "version": null,
-  "firmware": {
-    "name": "VanShop2.ino.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/ino/VanShop2.ino.bin",
-    "size": 2488816,
-    "sha256": "20786d083e48a5e0cbcd47427d4a319446a3806d84c857124d1d445f831ebca6",
-    "path": "firmware/main/ino/VanShop2.ino.bin",
-    "ts": 1797420676114
-  },
   "partitions": {
     "name": "VanShop2.ino.partitions.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/part/VanShop2.ino.partitions.bin",
