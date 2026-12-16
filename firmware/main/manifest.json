@@ -1,13 +1,5 @@
 {
   "product": "Watchdog",
   "program": "main",
-  "version": null,
-  "bootloader": {
-    "name": "VanShop2.ino.bootloader.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/main/boot/VanShop2.ino.bootloader.bin",
-    "size": 24992,
-    "sha256": "47bbbfca119fe87190f63a67af9d85adff6433bcf3812ec92a9b9c9416a53ad1",
-    "path": "firmware/main/boot/VanShop2.ino.bootloader.bin",
-    "ts": 1797379280580
-  }
+  "version": null
 }
