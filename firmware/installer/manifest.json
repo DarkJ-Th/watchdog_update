@@ -1,13 +1,5 @@
 {
   "product": "Watchdog",
   "program": "installer",
-  "version": null,
-  "bootloader": {
-    "name": "PromptPay_Installer.ino.bootloader.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/installer/boot/PromptPay_Installer.ino.bootloader.bin",
-    "size": 24992,
-    "sha256": "47bbbfca119fe87190f63a67af9d85adff6433bcf3812ec92a9b9c9416a53ad1",
-    "path": "firmware/installer/boot/PromptPay_Installer.ino.bootloader.bin",
-    "ts": 1797421261282
-  }
+  "version": null
 }
