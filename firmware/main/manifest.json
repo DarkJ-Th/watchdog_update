@@ -8,7 +8,7 @@
     "size": 1896112,
     "sha256": "7c0c9b12a10deb365c1e80760e9f24559670dfa74759e0e1a66945e36def1111",
     "path": "firmware/main/ino/VanShop2.ino.bin",
-    "ts": 1797379251798
+    "ts": 1797379296375
   },
   "partitions": {
     "name": "VanShop2.ino.partitions.bin",
