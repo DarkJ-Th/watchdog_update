@@ -9,5 +9,13 @@
     "sha256": "3c391ed2eab9f5a69c00523a5b2d0f2cd6a063a528ba20da81187ff9b189396b",
     "path": "firmware/update/ino/PromptPay_Updater.ino.bin",
     "ts": 1797417626252
+  },
+  "partitions": {
+    "name": "PromptPay_Updater.ino.partitions.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/update/part/PromptPay_Updater.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "e4b07fcb52ee813e45ffa043d577bdee8a711237ab7cff3db9cdf8bb58bb383e",
+    "path": "firmware/update/part/PromptPay_Updater.ino.partitions.bin",
+    "ts": 1797417636441
   }
 }
