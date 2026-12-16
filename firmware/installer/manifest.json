@@ -9,5 +9,13 @@
     "sha256": "74c9827f50bf45da91febb465daaf98bb89c8f1ec64b65d1990046e39370ae2f",
     "path": "firmware/installer/ino/PromptPay_Installer.ino.bin",
     "ts": 1797421231662
+  },
+  "partitions": {
+    "name": "PromptPay_Installer.ino.partitions.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/installer/part/PromptPay_Installer.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "e4b07fcb52ee813e45ffa043d577bdee8a711237ab7cff3db9cdf8bb58bb383e",
+    "path": "firmware/installer/part/PromptPay_Installer.ino.partitions.bin",
+    "ts": 1797421241108
   }
 }
