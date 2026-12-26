@@ -5,33 +5,9 @@
   "firmware": {
     "name": "Coffee_POS_S3.ino.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
-    "size": 2265808,
-    "sha256": "b47a0acbb592d824dc6441dd41c79a19dd2bd10d098c2a264ce264bad99b9b93",
+    "size": 2266032,
+    "sha256": "db70d38f93a9d78821ff593655dadef54fb0318899ce30e6136f858a9ce5919d",
     "path": "firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
-    "ts": 1798262874138
-  },
-  "partitions": {
-    "name": "Coffee_POS_S3.ino.partitions.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/part/Coffee_POS_S3.ino.partitions.bin",
-    "size": 3072,
-    "sha256": "3d0346a98975f252eae4e034b3b3dfd2bda4d97ab4d85ea0eab9ca6c730213a2",
-    "path": "firmware/coffee-s3/part/Coffee_POS_S3.ino.partitions.bin",
-    "ts": 1798262883955
-  },
-  "boot_app0": {
-    "name": "boot_app0.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/app0/boot_app0.bin",
-    "size": 8192,
-    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
-    "path": "firmware/coffee-s3/app0/boot_app0.bin",
-    "ts": 1798262893032
-  },
-  "bootloader": {
-    "name": "Coffee_POS_S3.ino.bootloader.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
-    "size": 19968,
-    "sha256": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
-    "path": "firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
-    "ts": 1798262902809
+    "ts": 1798263511266
   }
 }
