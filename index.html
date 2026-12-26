@@ -79,7 +79,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px}
 <body>
 <div class="hero"><div class="wrap">
   <h1>🐶 ProjaceUpdate</h1>
-  <p>3 โปรแกรม (โปรเจคหลัก / Installer / Update) แยกกันโดยสิ้นเชิง — โปรแกรมละ 4 ไฟล์ เวอร์ชัน manifest และลิงก์ของตัวเอง</p>
+  <p>4 โปรแกรม (โปรเจคหลัก / Installer / Update / Coffee POS S3) แยกกันโดยสิ้นเชิง — โปรแกรมละ 4 ไฟล์ เวอร์ชัน manifest และลิงก์ของตัวเอง</p>
   <span class="chip"><span class="dot off" id="dot"></span><span id="status">กำลังเชื่อมต่อ...</span></span>
 </div></div>
 
@@ -102,11 +102,12 @@ summary{cursor:pointer;font-weight:700;font-size:15px}
 <div class="toast" id="toast"></div>
 
 <script>
-/* ---- โปรแกรม 3 ตัว × ไฟล์ 4 ช่อง (แต่ละโปรแกรมมีเวอร์ชัน + manifest + ลิงก์ของตัวเอง) ---- */
+/* ---- โปรแกรม 4 ตัว × ไฟล์ 4 ช่อง (แต่ละโปรแกรมมีเวอร์ชัน + manifest + ลิงก์ของตัวเอง) ---- */
 const PROGS=[
   {id:"main",     icon:"🧩", title:"โปรแกรมหลัก (Main Project)"},
   {id:"installer",icon:"💿", title:"โปรแกรม Installer"},
-  {id:"update",   icon:"🔄", title:"โปรแกรม Update"}
+  {id:"update",   icon:"🔄", title:"โปรแกรม Update"},
+  {id:"coffee-s3",icon:"☕", title:"Coffee POS S3"}
 ];
 const SLOTS=[
   {id:"ino", mk:"firmware",  label:".ino.bin",   hint:"xxx.ino.bin",    short:"APP"},
