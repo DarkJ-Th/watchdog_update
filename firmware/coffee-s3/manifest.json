@@ -2,14 +2,6 @@
   "product": "Watchdog",
   "program": "coffee-s3",
   "version": "1.2.3",
-  "firmware": {
-    "name": "Coffee_POS_S3.ino.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
-    "size": 2266032,
-    "sha256": "db70d38f93a9d78821ff593655dadef54fb0318899ce30e6136f858a9ce5919d",
-    "path": "firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
-    "ts": 1798263511266
-  },
   "partitions": {
     "name": "Coffee_POS_S3.ino.partitions.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/part/Coffee_POS_S3.ino.partitions.bin",
