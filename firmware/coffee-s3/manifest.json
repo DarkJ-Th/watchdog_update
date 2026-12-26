@@ -1,13 +1,5 @@
 {
   "product": "Watchdog",
   "program": "coffee-s3",
-  "version": "1.2.3",
-  "bootloader": {
-    "name": "Coffee_POS_S3.ino.bootloader.bin",
-    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
-    "size": 19968,
-    "sha256": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
-    "path": "firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
-    "ts": 1798263541557
-  }
+  "version": "1.2.3"
 }
