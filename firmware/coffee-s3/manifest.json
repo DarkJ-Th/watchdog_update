@@ -1,7 +1,7 @@
 {
   "product": "Watchdog",
   "program": "coffee-s3",
-  "version": null,
+  "version": "1.2.3",
   "firmware": {
     "name": "Coffee_POS_S3.ino.bin",
     "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
