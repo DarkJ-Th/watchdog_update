@@ -9,5 +9,13 @@
     "sha256": "b47a0acbb592d824dc6441dd41c79a19dd2bd10d098c2a264ce264bad99b9b93",
     "path": "firmware/coffee-s3/ino/Coffee_POS_S3.ino.bin",
     "ts": 1798262874138
+  },
+  "partitions": {
+    "name": "Coffee_POS_S3.ino.partitions.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/part/Coffee_POS_S3.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "3d0346a98975f252eae4e034b3b3dfd2bda4d97ab4d85ea0eab9ca6c730213a2",
+    "path": "firmware/coffee-s3/part/Coffee_POS_S3.ino.partitions.bin",
+    "ts": 1798262883955
   }
 }
