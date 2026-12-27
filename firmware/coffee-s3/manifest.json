@@ -25,5 +25,13 @@
     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
     "path": "firmware/coffee-s3/app0/boot_app0.bin",
     "ts": 1798372281474
+  },
+  "bootloader": {
+    "name": "Coffee_POS_S3.ino.bootloader.bin",
+    "url": "https://raw.githubusercontent.com/darkj-th/WRPAwebshop/main/firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
+    "size": 19968,
+    "sha256": "84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc",
+    "path": "firmware/coffee-s3/boot/Coffee_POS_S3.ino.bootloader.bin",
+    "ts": 1798372291616
   }
 }
